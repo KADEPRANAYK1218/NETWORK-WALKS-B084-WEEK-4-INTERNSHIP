@@ -157,7 +157,7 @@ The full report (`Mediroza_Penetration_Testing_Report.pdf`) contains 22 figures 
 | 14 | `qpdf` decryption of all three reports   <img width="1696" height="578" alt="image" src="https://github.com/user-attachments/assets/dfacad3e-00a7-40e9-b461-6be127488593" />|
 | 15 | Decrypted reports alongside original encrypted downloads  <img width="1543" height="613" alt="image" src="https://github.com/user-attachments/assets/a5d59241-5e1c-4258-a4a2-8c7ebfb31d80" /> |
 | 16–18 | Decrypted pathology reports, Lab Refs LR-2024-1187 / 1192 / 1205 (patient details blurred) |
-| 19 | `exiftool` output revealing internal author and the database backup note |
+| 19 | `exiftool` output revealing internal author and the database backup note    <img width="1053" height="754" alt="image" src="https://github.com/user-attachments/assets/ed64db1a-a36e-4a01-9137-fa6087941db6" />|
 | 20–21 | Exposed staff salary table (names/salaries blurred) |
 | 22 | Exposed hospital shareholder register (names/holdings blurred) |
 
