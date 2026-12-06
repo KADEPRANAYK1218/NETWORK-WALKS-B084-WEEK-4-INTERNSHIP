@@ -159,10 +159,10 @@ The full report (`Mediroza_Penetration_Testing_Report.pdf`) contains 22 figures 
 | 16–18 | Decrypted pathology reports, Lab Refs LR-2024-1187 / 1192 / 1205 (patient details blurred)  
 <img width="1241" height="1754" alt="image" src="https://github.com/user-attachments/assets/3d1799ac-229a-42b0-b596-a3e1a78fb7d7" />
 <img width="1241" height="1754" alt="image" src="https://github.com/user-attachments/assets/2b27fa7f-e0c3-40ae-b4a7-14f36d3bd10b" />
-<img width="1241" height="1754" alt="image" src="https://github.com/user-attachments/assets/3ea29bc7-d4d0-4124-8d60-c51b37e41a1e" />|
-| 19 | `exiftool` output revealing internal author and the database backup note  <img width="1053" height="754" alt="image" src="https://github.com/user-attachments/assets/ed64db1a-a36e-4a01-9137-fa6087941db6" />|
-|20–21| Exposed staff salary table (names/salaries blurred) <img width="1754" height="1241" alt="image" src="https://github.com/user-attachments/assets/5ef57a15-4d3a-448e-9843-cd902332cb64" /> <img width="1754" height="1241" alt="image" src="https://github.com/user-attachments/assets/9a1fe549-f758-441e-8667-5709b26d743f" />|
-| 22 | Exposed hospital shareholder register (names/holdings blurred)  <img width="1754" height="1241" alt="image" src="https://github.com/user-attachments/assets/d2e05245-3a09-43eb-9979-269783274b78" />|
+<img width="1241" height="1754" alt="image" src="https://github.com/user-attachments/assets/3ea29bc7-d4d0-4124-8d60-c51b37e41a1e" />
+| 19 | `exiftool` output revealing internal author and the database backup note  <img width="1053" height="754" alt="image" src="https://github.com/user-attachments/assets/ed64db1a-a36e-4a01-9137-fa6087941db6" />
+| 20–21 | Exposed staff salary table (names/salaries blurred) <img width="1754" height="1241" alt="image" src="https://github.com/user-attachments/assets/5ef57a15-4d3a-448e-9843-cd902332cb64" /> <img width="1754" height="1241" alt="image" src="https://github.com/user-attachments/assets/9a1fe549-f758-441e-8667-5709b26d743f" />
+| 22  | Exposed hospital shareholder register (names/holdings blurred)  <img width="1754" height="1241" alt="image" src="https://github.com/user-attachments/assets/d2e05245-3a09-43eb-9979-269783274b78" />
 
 ---
 
