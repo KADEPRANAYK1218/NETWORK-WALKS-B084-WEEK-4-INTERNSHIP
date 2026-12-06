@@ -151,7 +151,7 @@ The full report (`Mediroza_Penetration_Testing_Report.pdf`) contains 22 figures 
 | 3–4 | Standard validation responses for invalid username / incorrect password    <img width="1919" height="874" alt="image" src="https://github.com/user-attachments/assets/dfc8abbd-97d9-4dd7-b327-7651aa925f03" />  <img width="1919" height="676" alt="image" src="https://github.com/user-attachments/assets/aeca16e6-46a9-4c7e-9dde-2ea5e76aa8c5" /> |
 | 5 | Unhandled `mysqli_query()` syntax error confirming SQL injection |
 | 6 | Authenticated Patient Portal reached via SQL injection bypass  <img width="1919" height="855" alt="image" src="https://github.com/user-attachments/assets/e6aec186-1567-4c5a-a41c-a0592c06bc90" /> |
-| 7–9 | `$pdf$` hashes extracted from reports 1–3 <img width="1917" height="962" alt="image" src="https://github.com/user-attachments/assets/f7898241-6f98-4c99-900a-84c20ea386d3" />    <img width="1917" height="962" alt="image" src="https://github.com/user-attachments/assets/8c9c965b-b074-4eab-8302-f77b8c61cc6c" /> |
+| 7–9 | `$pdf$` hashes extracted from reports 1–3 <img width="1917" height="962" alt="image" src="https://github.com/user-attachments/assets/f7898241-6f98-4c99-900a-84c20ea386d3" />    <img width="1917" height="962" alt="image" src="https://github.com/user-attachments/assets/8c9c965b-b074-4eab-8302-f77b8c61cc6c" />  <img width="1911" height="968" alt="image" src="https://github.com/user-attachments/assets/bbbe7b20-9784-4897-8df1-79d275f621c8" />|
 | 10 | Initial 100-word dictionary attack against report 3 fails |
 | 11–13 | Passwords recovered for reports 3, 1 and 2 (values blurred) |
 | 14 | `qpdf` decryption of all three reports |
