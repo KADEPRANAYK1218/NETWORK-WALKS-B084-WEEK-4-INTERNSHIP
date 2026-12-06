@@ -146,7 +146,9 @@ The full report (`Mediroza_Penetration_Testing_Report.pdf`) contains 22 figures 
 
 | Figure | Description |
 |---|---|
-| 1 | `robots.txt` disclosing `/patient/`, `/staff/` and `/old/` |
+| 1 | `robots.txt` disclosing `/patient/`, `/staff/` and `/old/`
+https://github.com/KADEPRANAYK1218/NETWORK-WALKS-B084-WEEK-4-INTERNSHIP/blob/main/MILESTONE%201/week%204%201%20.png
+|
 | 2 | Patient Portal login page |
 | 3–4 | Standard validation responses for invalid username / incorrect password |
 | 5 | Unhandled `mysqli_query()` syntax error confirming SQL injection |
