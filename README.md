@@ -162,7 +162,7 @@ The full report (`Mediroza_Penetration_Testing_Report.pdf`) contains 22 figures 
 <img width="1241" height="1754" alt="image" src="https://github.com/user-attachments/assets/3ea29bc7-d4d0-4124-8d60-c51b37e41a1e" />|
 | 19 | `exiftool` output revealing internal author and the database backup note    <img width="1053" height="754" alt="image" src="https://github.com/user-attachments/assets/ed64db1a-a36e-4a01-9137-fa6087941db6" />|
 | 20–21 | Exposed staff salary table (names/salaries blurred) <img width="1754" height="1241" alt="image" src="https://github.com/user-attachments/assets/5ef57a15-4d3a-448e-9843-cd902332cb64" /> <img width="1754" height="1241" alt="image" src="https://github.com/user-attachments/assets/9a1fe549-f758-441e-8667-5709b26d743f" />|
-| 22 | Exposed hospital shareholder register (names/holdings blurred)  <img width="1754" height="1241" alt="image" src="https://github.com/user-attachments/assets/d2e05245-3a09-43eb-9979-269783274b78" /> |
+| 22 | Exposed hospital shareholder register (names/holdings blurred)  <img width="1754" height="1241" alt="image" src="https://github.com/user-attachments/assets/d2e05245-3a09-43eb-9979-269783274b78" />|
 
 ---
 
