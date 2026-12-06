@@ -155,7 +155,7 @@ The full report (`Mediroza_Penetration_Testing_Report.pdf`) contains 22 figures 
 | 10 | Initial 100-word dictionary attack against report 3 fails   <img width="1902" height="973" alt="image" src="https://github.com/user-attachments/assets/5911403e-45d0-47da-ad7c-6e49bc070dfb" />|
 | 11–13 | Passwords recovered for reports 3, 1 and 2 (values blurred) |
 | 14 | `qpdf` decryption of all three reports   <img width="1696" height="578" alt="image" src="https://github.com/user-attachments/assets/dfacad3e-00a7-40e9-b461-6be127488593" />|
-| 15 | Decrypted reports alongside original encrypted downloads |
+| 15 | Decrypted reports alongside original encrypted downloads  <img width="1543" height="613" alt="image" src="https://github.com/user-attachments/assets/a5d59241-5e1c-4258-a4a2-8c7ebfb31d80" /> |
 | 16–18 | Decrypted pathology reports, Lab Refs LR-2024-1187 / 1192 / 1205 (patient details blurred) |
 | 19 | `exiftool` output revealing internal author and the database backup note |
 | 20–21 | Exposed staff salary table (names/salaries blurred) |
