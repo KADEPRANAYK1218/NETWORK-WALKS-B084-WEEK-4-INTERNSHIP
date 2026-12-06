@@ -150,7 +150,7 @@ The full report (`Mediroza_Penetration_Testing_Report.pdf`) contains 22 figures 
 | 2 | Patient Portal login page     <img width="1919" height="859" alt="image" src="https://github.com/user-attachments/assets/88669c2e-8924-4a29-935f-3dcd3e1923d4" />|
 | 3–4 | Standard validation responses for invalid username / incorrect password    <img width="1919" height="874" alt="image" src="https://github.com/user-attachments/assets/dfc8abbd-97d9-4dd7-b327-7651aa925f03" />  <img width="1919" height="676" alt="image" src="https://github.com/user-attachments/assets/aeca16e6-46a9-4c7e-9dde-2ea5e76aa8c5" /> |
 | 5 | Unhandled `mysqli_query()` syntax error confirming SQL injection |
-| 6 | Authenticated Patient Portal reached via SQL injection bypass |
+| 6 | Authenticated Patient Portal reached via SQL injection bypass  <img width="1919" height="855" alt="image" src="https://github.com/user-attachments/assets/e6aec186-1567-4c5a-a41c-a0592c06bc90" /> |
 | 7–9 | `$pdf$` hashes extracted from reports 1–3 |
 | 10 | Initial 100-word dictionary attack against report 3 fails |
 | 11–13 | Passwords recovered for reports 3, 1 and 2 (values blurred) |
